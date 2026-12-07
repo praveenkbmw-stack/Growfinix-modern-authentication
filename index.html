@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090b16" />
+  <title>SPACER — Welcome back</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="page-shell">
+    <nav class="topbar">
+      <a class="brand" href="#" aria-label="spacer home">
+        <span class="brand-mark">S</span><span>spacer<span class="brand-dot">.</span></span>
+      </a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme">
+        <span id="themeIcon">☼</span><span class="theme-label">Light mode</span>
+      </button>
+    </nav>
+
+    <section class="auth-layout">
+      <aside class="intro-panel">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR SPACE TO CREATE</div>
+        <h1>Make room for<br><span>what’s next.</span></h1>
+        <p class="intro-copy">A calmer, clearer way to get into your workspace. Pick up right where your ideas left off.</p>
+        <div class="visual-card">
+          <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+          <div class="visual-core"><span>✦</span></div>
+          <div class="visual-chip chip-top"><span class="chip-dot"></span> Your workspace</div>
+          <div class="visual-chip chip-bottom">Ideas in motion <b>↗</b></div>
+          <div class="spark spark-one">✧</div><div class="spark spark-two">✦</div>
+        </div>
+        <div class="trust-row"><div class="avatar-stack"><i>A</i><i>M</i><i>J</i><i>+</i></div><span>Good things start here.</span></div>
+      </aside>
+
+      <section class="form-panel" aria-label="Authentication">
+        <div class="form-card">
+          <div class="mobile-brand"><span class="brand-mark">S</span><span>nova<span class="brand-dot">.</span></span></div>
+          <div class="form-heading">
+            <div class="mini-label" id="formEyebrow">WELCOME BACK</div>
+            <h2 id="formTitle">Sign in to spacer</h2>
+            <p id="formSubtitle">Enter your details to access your account.</p>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="Choose a form">
+            <button class="tab active" id="loginTab" role="tab" aria-selected="true" type="button">Sign in</button>
+            <button class="tab" id="signupTab" role="tab" aria-selected="false" type="button">Create account</button>
+            <span class="tab-indicator" id="tabIndicator"></span>
+          </div>
+
+          <form id="loginForm" novalidate>
+            <div class="field">
+              <label for="loginEmail">Email address</label>
+              <div class="input-wrap"><span class="input-icon">✉</span><input id="loginEmail" type="email" placeholder="you@example.com" autocomplete="email" /><span class="field-status" id="loginEmailStatus"></span></div>
+              <small class="field-error" id="loginEmailError"></small>
+            </div>
+            <div class="field">
+              <div class="label-row"><label for="loginPassword">Password</label><button class="text-link" type="button" id="forgotLink">Forgot password?</button></div>
+              <div class="input-wrap"><span class="input-icon">⌑</span><input id="loginPassword" type="password" placeholder="Enter your password" autocomplete="current-password" /><button class="show-password" type="button" data-toggle="loginPassword">Show</button></div>
+              <small class="field-error" id="loginPasswordError"></small>
+            </div>
+            <div class="form-options"><label class="check-label"><input type="checkbox" id="rememberMe" /><span class="custom-check"></span>Remember me</label><span class="secure-note">Protected sign-in</span></div>
+            <button class="primary-btn" type="submit"><span>Sign in</span><b>→</b></button>
+          </form>
+
+          <form id="signupForm" class="hidden" novalidate>
+            <div class="field">
+              <label for="fullName">Full name</label>
+              <div class="input-wrap"><span class="input-icon">♙</span><input id="fullName" type="text" placeholder="Your name" autocomplete="name" /></div>
+              <small class="field-error" id="fullNameError"></small>
+            </div>
+            <div class="field">
+              <label for="signupEmail">Email address</label>
+              <div class="input-wrap"><span class="input-icon">✉</span><input id="signupEmail" type="email" placeholder="you@example.com" autocomplete="email" /></div>
+              <small class="field-error" id="signupEmailError"></small>
+            </div>
+            <div class="field">
+              <label for="signupPassword">Password</label>
+              <div class="input-wrap"><span class="input-icon">⌑</span><input id="signupPassword" type="password" placeholder="Create a strong password" autocomplete="new-password" /><button class="show-password" type="button" data-toggle="signupPassword">Show</button></div>
+              <div class="strength-row"><div class="strength-track"><i id="strengthBar"></i></div><span id="strengthText">Password strength</span></div>
+              <small class="field-error" id="signupPasswordError"></small>
+            </div>
+            <div class="field">
+              <label for="confirmPassword">Confirm password</label>
+              <div class="input-wrap"><span class="input-icon">⌑</span><input id="confirmPassword" type="password" placeholder="Enter your password again" autocomplete="new-password" /><button class="show-password" type="button" data-toggle="confirmPassword">Show</button></div>
+              <small class="field-error" id="confirmPasswordError"></small>
+            </div>
+            <label class="check-label terms"><input type="checkbox" id="terms" /><span class="custom-check"></span><span>I agree to the <a href="#" class="text-link inline-link" id="termsLink">Terms &amp; Conditions</a></span></label>
+            <small class="field-error" id="termsError"></small>
+            <button class="primary-btn" type="submit"><span>Create account</span><b>→</b></button>
+          </form>
+
+          <div class="divider"><span></span><em>OR CONTINUE WITH</em><span></span></div>
+          <div class="social-row">
+            <button class="social-btn" type="button" data-social="Google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.23c0-.72-.06-1.25-.19-1.8H12v3.4h5.52c-.11.85-.72 2.13-2.07 2.99l-.02.11 3.01 2.33.21.02c1.94-1.79 3.05-4.42 3.05-7.05Z"/><path fill="#34A853" d="M12 22c2.7 0 4.97-.89 6.63-2.42l-3.16-2.45c-.85.59-1.99 1-3.47 1-2.65 0-4.9-1.79-5.7-4.27l-.1.01-3.13 2.42-.03.1A10 10 0 0 0 12 22Z"/><path fill="#FBBC05" d="M6.3 13.86A6.02 6.02 0 0 1 5.98 12c0-.65.11-1.28.3-1.86l-.01-.13-3.16-2.46-.1.05A9.97 9.97 0 0 0 2 12c0 1.6.38 3.12 1.05 4.4l3.25-2.54Z"/><path fill="#EA4335" d="M12 5.87c1.88 0 3.15.81 3.87 1.49l2.82-2.75C16.96 3 14.7 2 12 2a10 10 0 0 0-8.99 5.6l3.27 2.54C7.1 7.66 9.35 5.87 12 5.87Z"/></svg>Google</button>
+            <button class="social-btn" type="button" data-social="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.31-3.76-1.31-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.7 1.15 1.7 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.24-5.1 5.51.4.35.75 1.03.75 2.08v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>GitHub</button>
+          </div>
+          <p class="demo-note">Frontend demo · No real account is created</p>
+        </div>
+        <footer class="form-footer">© 2026 spacer Studio <span>·</span> Designed for your next idea</footer>
+     <footer class="footer">
+    Designed by SPACER</a>
+</footer> </section>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"><span class="toast-icon">✓</span><span id="toastMessage">Done</span></div>
+
+  <div class="modal-backdrop hidden" id="forgotModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button class="modal-close" id="closeModal" type="button" aria-label="Close">×</button>
+      <div class="modal-icon">✉</div>
+      <div class="mini-label">PASSWORD ASSISTANCE</div>
+      <h3 id="modalTitle">Forgot your password?</h3>
+      <p>Enter your email and we’ll show a demo confirmation. No email will actually be sent.</p>
+      <form id="forgotForm" novalidate>
+        <div class="field"><label for="forgotEmail">Email address</label><div class="input-wrap"><span class="input-icon">✉</span><input id="forgotEmail" type="email" placeholder="you@example.com" /></div><small class="field-error" id="forgotEmailError"></small></div>
+        <button class="primary-btn" type="submit"><span>Continue</span><b>→</b></button>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
